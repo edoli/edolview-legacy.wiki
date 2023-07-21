@@ -6,7 +6,7 @@ First step is setup reverse SSH tunneling. This allows remote server to access l
 ```
 ssh -R 31232:127.0.0.1:21734 username@remoteserver
 ```
-* The -R (reverse) option tells ssh that new SSH sessions must be created on the remote computer.
+* The -R (reverse) option determines remote port forwarding, allowing remote server to access your laptop (127.0.0.1).
 * The "31232:127.0.0.1:21734 " tells ssh that connection requests to port 31232 on the remote server should be forwarded to port 21734 on the local computer. You can pick any port number, but it is safe to use one of [unofficial ports](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers).
 * username@remoteserver is the user account the remote computer is going to connect.
 
