@@ -1,3 +1,6 @@
+> **Warning**  
+> Remote image loader feature is in experimental. This feature may not work properly.
+
 When you want to see image on remote server you can use remote viewer feature of EdolView. This feature uses socket communication between EdolView and remote server. A host name and a port number can be found on toolbar.
 
 ![image](https://github.com/edoli/edolview/assets/2304569/5bf31976-9b92-460f-bfe6-05b06e572cc7)
