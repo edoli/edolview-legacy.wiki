@@ -1,6 +1,7 @@
 > **Warning**  
 > Remote image loader feature is in experimental. This feature may not work properly.
 
+# Setup
 When you want to see image on remote server you can use remote viewer feature of EdolView. This feature uses socket communication between EdolView and remote server. A host name and a port number can be found on toolbar.
 
 ![image](https://github.com/edoli/edolview/assets/2304569/5bf31976-9b92-460f-bfe6-05b06e572cc7)
@@ -14,6 +15,8 @@ ssh -R 31232:127.0.0.1:21734 username@remoteserver
 * username@remoteserver is the user account the remote computer is going to connect.
 
 Here, default port is 21734 (the port can be different). 
+
+# Using Python Script
 To send image from remote serve to local viewer, download python script [python/edolview.py](https://github.com/edoli/edolview/blob/master/python/edolview.py) and use `send_image` function. A port number of `EdolView` class should be same as forwarded port. For example if you forward port `31232` then code looks like following:
 ```
 import cv2
@@ -22,3 +25,20 @@ ev = EdolView(port=31232)
 ev.send_image('some name', image)
 ```
 If you use default port (21734), you can omit the port number.
+
+
+https://github.com/edoli/edolview/assets/2304569/d86dd66a-70e3-4d41-bccb-155132373170
+
+
+
+# Using Visual Studio Code Extension
+Another way of using remote viewer feature is using [vscode extension](https://github.com/edoli/edolview-vscode). After installing extension, `Send Image to EdolView` item appears on context menu of `VARIABLES` and files in `EXPLORER`. After you clicked the button data of variable or file is sent to EdolView and show the image file.
+
+| Context menu of variable    | Context menu of file |
+| -------- | ------- |
+| <img alt="Screenshot 2023-07-29 234152" src="https://github.com/edoli/edolview/assets/2304569/a6dc43cf-0664-4034-915b-9bbfa48ce682">| <img alt="Screenshot 2023-07-29 234220" src="https://github.com/edoli/edolview/assets/2304569/bb5d7f33-d92f-4b87-b3ca-f1fa3ad7fecd">|
+
+Currently vscode extension only support `Numpy` and `PyTorch` data in python. I have plan to support C++ OpenCV data in future.
+
+https://github.com/edoli/edolview/assets/2304569/b4e9f789-048b-4142-bd1f-2d7cfa7848d7
+
