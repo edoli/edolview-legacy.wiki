@@ -36,7 +36,7 @@ Another way of using remote viewer feature is using [vscode extension](https://g
 
 | Context menu of variable    | Context menu of file |
 | -------- | ------- |
-| <img alt="Screenshot 2023-07-29 234152" src="https://github.com/edoli/edolview/assets/2304569/a6dc43cf-0664-4034-915b-9bbfa48ce682">| <img alt="Screenshot 2023-07-29 234220" src="https://github.com/edoli/edolview/assets/2304569/bb5d7f33-d92f-4b87-b3ca-f1fa3ad7fecd">|
+| ![](https://github.com/edoli/edolview/assets/2304569/a6dc43cf-0664-4034-915b-9bbfa48ce682)| ![](https://github.com/edoli/edolview/assets/2304569/bb5d7f33-d92f-4b87-b3ca-f1fa3ad7fecd)|
 
 Currently vscode extension only support `Numpy` and `PyTorch` data in python. I have plan to support C++ OpenCV data in future.
 
