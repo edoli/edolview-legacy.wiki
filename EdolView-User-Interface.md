@@ -2,11 +2,13 @@
 
 ## Shortcuts
 
-* Fullscreen: `F11`
-* UI scale up: `ctrl` + `]`
-* UI scale down: `ctrl` + `[`
-* RGB Tooltip toggle: `ctrl` + `E`
-* Load from clipboard: `ctrl` + `D`
+| Function | Keys |
+|-|-|
+| Fullscreen | `F11` |
+| UI scale up | `ctrl` + `]` |
+| UI scale down | `ctrl` + `[` |
+| RGB Tooltip toggle | `ctrl` + `E` |
+| Load from clipboard | `ctrl` + `D` |
 
 
 ## Show pixel values
